@@ -1,0 +1,27 @@
+{
+  "CP1": {
+    "foto": [
+      "CP1/cp1a.jpg",
+      "CP1/cp1b.jpg"
+    ],
+    "metadata": {
+      "Kondisi": "Baik",
+      "Tanggal_Survei": "2025-10-15",
+      "Petugas": "Tim A",
+      "Catatan": "Lokasi mudah diakses, volume sampah rendah."
+    },
+    "deskripsi_tambahan": "TPS legal dengan fasilitas cukup, dekat pemukiman."
+  },
+  "CP2": {
+    "foto": [
+      "CP2/cp2a.jpg"
+    ],
+    "metadata": {
+      "Kondisi": "Buruk",
+      "Tanggal_Survei": "2025-10-18",
+      "Petugas": "Tim B",
+      "Catatan": "Perlu penanganan segera."
+    },
+    "deskripsi_tambahan": "Tumpukan sampah liar di lahan kosong."
+  }
+}
