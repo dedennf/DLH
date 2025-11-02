@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Detail Titik</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .gallery { display:flex; gap:10px; flex-wrap:wrap; }
+    .gallery img { width:240px; height:160px; object-fit:cover; border-radius:10px; border:1px solid #e5e7eb; }
+    .meta-table { width:100%; border-collapse:collapse; }
+    .meta-table th, .meta-table td { border-bottom:1px solid #e5e7eb; padding:8px; text-align:left; }
+    .meta-table th { width:220px; color:#0f172a; }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <div class="logo">SRGI</div>
+      <div class="brand">Detail Titik</div>
+    </div>
+    <nav class="nav-right">
+      <a href="index.html" class="nav-link">Kembali ke Peta</a>
+    </nav>
+  </header>
+
+  <div class="detail-container">
+    <h1 id="judul-titik">Memuat...</h1>
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="deskripsi">Deskripsi</button>
+      <button class="tab-btn" data-tab="foto">Foto</button>
+      <button class="tab-btn" data-tab="metadata">Metadata</button>
+      <button class="tab-btn" data-tab="unduh">Unduh Data</button>
+    </div>
+
+    <section id="tab-deskripsi" class="tab-content active">
+      <div id="deskripsi"></div>
+    </section>
+    <section id="tab-foto" class="tab-content">
+      <div id="galeri" class="gallery"></div>
+    </section>
+    <section id="tab-metadata" class="tab-content">
+      <table class="meta-table" id="meta-table"></table>
+    </section>
+    <section id="tab-unduh" class="tab-content">
+      <ul>
+        <li><a href="data/titik_sampah_legal.geojson" download>Unduh GeoJSON Legal</a></li>
+        <li><a href="data/titik_sampah_ilegal.geojson" download>Unduh GeoJSON Ilegal</a></li>
+      </ul>
+    </section>
+  </div>
+
+  <script src="js/detail.js"></script>
+</body>
+</html>

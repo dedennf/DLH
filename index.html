@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WebGIS Sampah v2.0</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin=""/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.Default.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="https://unpkg.com/leaflet.markercluster/dist/leaflet.markercluster.js"></script>
+  <script src="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.js"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-left">
+      <div class="logo">SPIG</div>
+      <div class="brand">SEBARAN TEMPAT SAMPAH - PROYEK KONSULTANSI TIM 4</div>
+    </div>
+    <nav class="nav-right">
+      <a href="detail.html" class="nav-link">Detail</a>
+    </nav>
+  </header>
+
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="card">
+        <h3>Layer</h3>
+        <label class="checkbox"><input type="checkbox" id="layer-legal" checked> Tempat Sampah Legal</label>
+        <label class="checkbox"><input type="checkbox" id="layer-ilegal" checked> Tempat Sampah Ilegal</label>
+      </div>
+
+      <div class="card">
+        <h3>Basemap</h3>
+        <label class="radio"><input type="radio" name="basemap" value="osm" checked> OpenStreetMap</label>
+        <label class="radio"><input type="radio" name="basemap" value="esri"> Esri Satelit</label>
+        <label class="radio"><input type="radio" name="basemap" value="carto"> Carto Light</label>
+      </div>
+
+      <div class="card">
+        <h3>Filter Kecamatan</h3>
+        <div class="control">
+          <select id="filter-kecamatan"><option value="">Semua Kecamatan</option></select>
+        </div>
+        <div class="control">
+          <button id="btn-reset">Reset Filter</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Statistik</h3>
+        <div id="stats-legal" class="stats"><em>Memuat...</em></div>
+        <div id="stats-ilegal" class="stats" style="margin-top:8px;"><em>Memuat...</em></div>
+      </div>
+
+      <div class="card">
+        <h3>Routing</h3>
+        <div class="control">
+          <button id="btn-lacak">Arahkan ke titik terakhir diklik</button>
+        </div>
+        <small>Gunakan izin lokasi browser agar rute dari posisi kamu dapat dihitung.</small>
+      </div>
+    </aside>
+
+    <!-- Map -->
+    <main id="map"></main>
+  </div>
+
+  <script src="js/map.js"></script>
+</body>
+</html>
